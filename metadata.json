@@ -1,0 +1,7 @@
+{
+  "name": "XCODERALITE",
+  "description": "A comprehensive attendance and SLIK data management application with Marketing and Super Admin roles, featuring Google Sheets integration.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
